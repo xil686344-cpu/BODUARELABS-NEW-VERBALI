@@ -4,6 +4,8 @@
 
 ![Verbali: Sitzung rein, unterschriftsreifes Protokoll raus](docs/screenshot-verbali-de.png)
 
+![Verbali-Demo: aufnehmen, erkennen, zuweisen, exportieren — Schritt für Schritt](docs/demo-verbali-de.gif)
+
 Web-App, dein **lokales Studio für automatische Protokolle**: Sitzung aufnehmen, live diktieren, Beschlüsse und Aufgaben erkennen, jede Aufgabe einer Person mit Datum zuweisen, als ICS in den Kalender und als TXT unterschriftsreif exportieren. Alle Daten bleiben auf deinem Gerät. Läuft auf **Mac, PC, iOS und Android**. ★ BoduareLabs ©.
 
 ## Funktionen
