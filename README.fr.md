@@ -4,6 +4,8 @@
 
 ![Verbali : réunion dedans, procès-verbal à signer dehors](docs/screenshot-verbali-fr.png)
 
+![Démo Verbali : enregistrez, détectez, attribuez, exportez — pas à pas](docs/demo-verbali-fr.gif)
+
 Web app, votre **studio local de procès-verbaux automatiques** : enregistrez la réunion, dictez en direct, détectez décisions et actions, assignez chaque action à une personne avec échéance, exportez en ICS vers le calendrier et en TXT prêt à signer. Toutes les données restent sur votre appareil. Fonctionne sur **Mac, PC, iOS et Android**. ★ BoduareLabs ©.
 
 ## Fonctionnalités
