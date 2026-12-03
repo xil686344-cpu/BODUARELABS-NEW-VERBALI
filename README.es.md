@@ -4,6 +4,8 @@
 
 ![Verbali: reunión dentro, acta firmable fuera](docs/screenshot-verbali-es.png)
 
+![Demo Verbali: graba, detecta, asigna, exporta — paso a paso](docs/demo-verbali-es.gif)
+
 Web app, tu **estudio local de actas automáticas**: graba la reunión, dicta en vivo, detecta decisiones y acciones, asigna cada acción a una persona con vencimiento, exporta ICS al calendario y TXT listo para firmar. Todos los datos quedan en tu dispositivo. Funciona en **Mac, PC, iOS y Android**. ★ BoduareLabs ©.
 
 ## Funciones
