@@ -4,6 +4,8 @@
 
 ![Verbali: riunione dentro, verbale firmabile fuori](docs/screenshot-verbali-it.png)
 
+![Demo Verbali: registra, rileva, assegna, esporta — passo passo](docs/demo-verbali-it.gif)
+
 Web app, il tuo **studio locale per verbali automatici**: registra la riunione, detta dal vivo, rileva decisioni e azioni, assegna ogni azione a una persona con scadenza, esporta ICS per il calendario e TXT pronto da firmare. Tutti i dati restano sul tuo dispositivo. Gira su **Mac, PC, iOS e Android**. ★ BoduareLabs ©.
 
 ## Funzioni
