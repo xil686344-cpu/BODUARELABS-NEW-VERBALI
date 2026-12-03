@@ -4,6 +4,8 @@
 
 ![Verbali: meeting in, signed minutes out](docs/screenshot-verbali-en.png)
 
+![Verbali demo: record, detect, assign, export — step by step](docs/demo-verbali-en.gif)
+
 Web app, your **local automatic-minutes studio**: record the meeting, dictate live, auto-detect decisions and actions, assign each action to a person with a due date, export ICS for the calendar and TXT ready to sign. All data stays on your device. Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
 
 ## Features
